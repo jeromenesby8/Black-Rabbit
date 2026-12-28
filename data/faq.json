@@ -1,0 +1,32 @@
+[
+  {
+    "title": "Horaires d'ouverture",
+    "keywords": ["horaire", "horaires", "heure d ouverture", "heures d ouverture", "ouvert", "ouvre", "ferme", "fermeture", "quand etes vous ouverts"],
+    "answer": "🕒 Nous sommes ouverts du lundi au samedi, de 8h à 18h. (À modifier dans data/faq.json)"
+  },
+  {
+    "title": "Adresse / localisation",
+    "keywords": ["adresse", "ou etes vous", "ou se trouve", "localisation", "situe", "emplacement", "venir"],
+    "answer": "📍 Nous sommes à Douala, Cameroun. Tapez /infos pour tous les détails. (À modifier dans data/faq.json)"
+  },
+  {
+    "title": "Livraison",
+    "keywords": ["livraison", "livrer", "livrez", "expedition", "expedier", "delai"],
+    "answer": "🚚 Nous livrons à domicile en 24 à 48h dans la ville. Les frais dépendent du quartier. (À modifier dans data/faq.json)"
+  },
+  {
+    "title": "Moyens de paiement",
+    "keywords": ["paiement", "payer", "payez", "mobile money", "orange money", "momo", "mtn", "especes", "cash"],
+    "answer": "💳 Nous acceptons Orange Money, MTN Mobile Money et les espèces à la livraison. (À modifier dans data/faq.json)"
+  },
+  {
+    "title": "Prix / tarifs",
+    "keywords": ["prix", "tarif", "tarifs", "combien", "cout", "coute"],
+    "answer": "💰 Tapez /catalogue pour voir tous nos produits avec leurs prix."
+  },
+  {
+    "title": "Contacter l'équipe",
+    "keywords": ["contact", "contacter", "joindre", "telephone", "numero", "appeler"],
+    "answer": "📞 Tapez /contact pour nos coordonnées, ou /humain pour parler à une personne."
+  }
+]
