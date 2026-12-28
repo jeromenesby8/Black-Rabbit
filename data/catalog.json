@@ -1,0 +1,5 @@
+[
+  { "name": "Produit exemple A", "price": 5000, "currency": "FCFA", "description": "Description courte du produit A" },
+  { "name": "Produit exemple B", "price": 12000, "currency": "FCFA", "description": "Description courte du produit B" },
+  { "name": "Service exemple C", "price": 25000, "currency": "FCFA", "description": "Description courte du service C" }
+]
