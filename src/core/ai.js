@@ -2,7 +2,7 @@
 // core/ai.js — résolution de problèmes (maths, société, culture générale…)
 // Utilise l'API gratuite Google Gemini (Google AI Studio).
 // Clé sur https://aistudio.google.com/apikey
-// Partagé par les 3 plateformes (WhatsApp, Telegram, Discord).
+// Partagé par les plateformes (WhatsApp, Telegram).
 // ------------------------------------------------------------
 const SYSTEM_PROMPT = `Tu es Black Rabbit, un assistant qui aide à résoudre des problèmes : mathématiques (calculs, équations, géométrie, statistiques...), questions sociales ou de société, culture générale, logique, etc.
 Réponds toujours en français, de façon claire et structurée : montre le raisonnement étape par étape quand c'est utile (surtout en maths), puis donne la réponse finale en gras.
