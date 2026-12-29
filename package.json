@@ -1,7 +1,7 @@
 {
   "name": "black-rabbit",
   "version": "2.0.0",
-  "description": "Black Rabbit — bot WhatsApp + Telegram + Discord (menu, FAQ, commandes, rendez-vous, rappels, modération de groupe, résolution de problèmes par IA, récupération d'image depuis un sticker)",
+  "description": "Black Rabbit \u2014 bot WhatsApp + Telegram + Discord (menu, FAQ, commandes, rendez-vous, rappels, mod\u00e9ration de groupe, r\u00e9solution de probl\u00e8mes par IA, r\u00e9cup\u00e9ration d'image depuis un sticker)",
   "private": true,
   "type": "module",
   "engines": {
@@ -11,12 +11,10 @@
     "start": "node --disable-warning=ExperimentalWarning src/start.js",
     "start:whatsapp": "node --disable-warning=ExperimentalWarning src/index.js",
     "start:telegram": "node --disable-warning=ExperimentalWarning src/telegram/run.js",
-    "start:discord": "node --disable-warning=ExperimentalWarning src/discord/run.js",
     "test": "node --disable-warning=ExperimentalWarning --test \"test/*.test.js\""
   },
   "dependencies": {
     "@whiskeysockets/baileys": "latest",
-    "discord.js": "^14",
     "pino": "latest",
     "qrcode-terminal": "latest",
     "sharp": "^0.33",
