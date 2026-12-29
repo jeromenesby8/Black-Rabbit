@@ -1,7 +1,7 @@
 {
   "name": "black-rabbit",
   "version": "2.0.0",
-  "description": "Black Rabbit \u2014 bot WhatsApp + Telegram + Discord (menu, FAQ, commandes, rendez-vous, rappels, mod\u00e9ration de groupe, r\u00e9solution de probl\u00e8mes par IA, r\u00e9cup\u00e9ration d'image depuis un sticker)",
+  "description": "Black Rabbit — bot WhatsApp + Telegram (menu, FAQ, commandes, rendez-vous, rappels, modération de groupe, résolution de problèmes par IA, récupération d'image depuis un sticker)",
   "private": true,
   "type": "module",
   "engines": {
