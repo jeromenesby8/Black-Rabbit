@@ -81,8 +81,13 @@ directement son identifiant numérique.
 
 ## Résolution de problèmes par IA (`•resoudre`)
 
-Utilise l'API **gratuite** de Groq. Crée une clé sur
-https://console.groq.com/keys et colle-la dans `GROQ_API_KEY`.
+Utilise l'API **gratuite** de Google Gemini (Google AI Studio). Connecte-toi
+avec un compte Google sur https://aistudio.google.com/apikey, clique sur
+"Create API key" et colle la clé dans `GEMINI_API_KEY`.
+
+_Remarque : le bot utilisait Groq au départ, mais son inscription connaît
+des bugs fréquents (erreurs OAuth, blocages selon la région) — Gemini est
+plus fiable à l'inscription et a aussi un quota gratuit généreux._
 
 ```
 •resoudre combien font 15% de 340 ?
