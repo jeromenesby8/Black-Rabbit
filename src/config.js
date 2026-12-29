@@ -41,19 +41,11 @@ export const config = {
   platforms: {
     whatsapp: bool(env.ENABLE_WHATSAPP, true),
     telegram: bool(env.ENABLE_TELEGRAM, false),
-    discord: bool(env.ENABLE_DISCORD, false),
   },
 
   telegram: {
     token: env.TELEGRAM_BOT_TOKEN || '',
     adminId: digits(env.TELEGRAM_ADMIN_ID),
-  },
-
-  discord: {
-    token: env.DISCORD_BOT_TOKEN || '',
-    clientId: env.DISCORD_CLIENT_ID || '',
-    adminId: digits(env.DISCORD_ADMIN_ID),
-    adminRoleId: env.DISCORD_ADMIN_ROLE_ID || '',
   },
 
   ai: {
