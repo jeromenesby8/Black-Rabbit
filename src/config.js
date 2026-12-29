@@ -57,8 +57,8 @@ export const config = {
   },
 
   ai: {
-    apiKey: env.GROQ_API_KEY || '',
-    model: env.AI_MODEL || 'llama-3.3-70b-versatile',
+    apiKey: env.GEMINI_API_KEY || '',
+    model: env.AI_MODEL || 'gemini-2.0-flash',
   },
 
   root: ROOT,
